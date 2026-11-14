@@ -8,8 +8,8 @@
     "contentSha256": "7bbc47207703dd51b92f41dd8239599d4b965ccb263eb21de4ce57c14f456cbc"
   },
   "controller": {
-    "commit": "98495275481aff381180771da6eba9da95bc7816",
-    "version": "0.2.0-draft.67"
+    "commit": "f3b3bf1ab60f62ebafa44c38c7ce56e908900227",
+    "version": "0.2.0-draft.68"
   },
-  "projectionSha256": "f074c8c946d775cb5a891d0059463745d2c51cb2931a212ad490f6e6380d8c3c"
+  "projectionSha256": "41ae0cc4a2a0ab4db98b20f407a98b1d902d948af07a01c5cff405a5e4fe514a"
 }
